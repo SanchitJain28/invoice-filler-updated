@@ -1,0 +1,30 @@
+[
+  {
+    "inputPdf": "./inputs/seller-A.pdf",
+    "invoiceNumber": "INV-0001",
+    "receiverNationalId": "",
+    "receiverVat": "",
+    "receiverFullName": "",
+    "receiverCountry": "",
+    "receiverCountryCode": "",
+    "receiverPhone": "",
+    "items": [
+      { "desc": "Paperback book", "country": "Spain", "value": 9 }
+    ],
+    "shippingCost": 0
+  },
+  {
+    "inputPdf": "./inputs/seller-B.pdf",
+    "invoiceNumber": "INV-0002",
+    "receiverNationalId": "",
+    "receiverVat": "",
+    "receiverFullName": "",
+    "receiverCountry": "",
+    "receiverCountryCode": "",
+    "receiverPhone": "",
+    "items": [
+      { "desc": "Paperback book", "country": "Spain", "value": 12 }
+    ],
+    "shippingCost": 0
+  }
+]
